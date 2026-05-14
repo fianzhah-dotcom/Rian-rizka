@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Undangan pernikahan premium luxury dengan tema navy dan gold."
+    />
+    <title>rian & Rizka mustika Wedding Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- GANTI MUSIK: letakkan file musik di folder proyek, lalu isi src di bawah, contoh: src="music/wedding.mp3" -->
+   <audio id="weddingMusic" src="musik.mp3" loop preload="auto"></audio>
+
+    <div class="cover" id="cover">
+      <div class="cover__ornament"></div>
+      <p class="eyebrow">The Wedding of</p>
+      <!-- GANTI NAMA: ubah nama mempelai di seluruh bagian yang memakai Aruna & Devano -->
+      <h1>RIAN <span>&</span> RIZKA MUZTIKA</h1>
+      <!-- GANTI TANGGAL: ubah tanggal tampilan di sini -->
+      <p class="cover__date">kamis, 20, agustus 2026</p>
+      <button class="gold-button" id="openInvitation" type="button">Buka Undangan</button>
+    </div>
+
+    <header class="hero section reveal">
+      <nav class="topbar">
+        <div class="nama-grup">
+        <span>Rian</span>
+        <span class="dan">&</span><span>Rizka mustika</span></div>
+        <button class="music-button" id="musicToggle" type="button" aria-label="musik.mp3">
+          Music
+        </button>
+        </nav>
+      
+      <div class="hero__content">
+        <p class="eyebrow">You Are Invited</p>
+        <h2>RIAN <span>&</span>RIZKA MUSTIKA</h2>
+        <p>
+          Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk
+          hadir dan memberikan doa restu pada hari bahagia kami.
+        </p>
+        <a class="gold-button" href="#rsvp">Konfirmasi Kehadiran</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section countdown reveal" id="countdown">
+        <p class="eyebrow">Counting The Days</p>
+        <h2>Menuju Hari Bahagia</h2>
+        <div class="countdown__grid" aria-live="polite">
+          <div><strong id="days">00</strong><span>Hari</span></div>
+          <div><strong id="hours">00</strong><span>Jam</span></div>
+          <div><strong id="minutes">00</strong><span>Menit</span></div>
+          <div><strong id="seconds">00</strong><span>Detik</span></div>
+        </div>
+      </section>
+
+      <section class="section event reveal" id="acara">
+        <p class="eyebrow">Wedding Event</p>
+        <h2>Akad & Resepsi</h2>
+        <div class="event__grid">
+          <article class="card">
+            <h3>Akad Nikah</h3>
+            <!-- GANTI TANGGAL: ubah tanggal dan jam akad di sini -->
+            <p class="event__time">kamis, 20 agustus 2026<br />09.00 WIB</p>
+            <!-- GANTI LOKASI: ubah nama gedung dan alamat akad di sini -->
+            <p>Grand Ballroom The Royale<br />Jl. Menteng Raya No. 24, Jakarta</p>
+          </article>
+          <article class="card">
+            <h3>Resepsi</h3>
+            <!-- GANTI TANGGAL: ubah tanggal dan jam resepsi di sini -->
+            <p class="event__time">kamis, 20 agustus 2026<br />11.00 - 14.00 WIB</p>
+            <!-- GANTI LOKASI: ubah nama gedung dan alamat resepsi di sini -->
+            <p>Grand Ballroom The Royale<br />Jl. Menteng Raya No. 24, Jakarta</p>
+          </article>
+        </div>
+        <!-- GANTI LOKASI: ubah link Google Maps pada href di bawah -->
+        <a class="outline-button" href="https://maps.google.com" target="_blank" rel="noreferrer">
+          Buka Google Maps
+        </a>
+      </section>
+<div class="gallery__grid">
+
+  <div class="photo-card" data-title="Lamaran"
+       data-desc="Momen sakral saat acara lamaran bersama keluarga besar."
+       data-img="public/foto1.jpg">
+    <img src="2.jpg" alt="Lamaran">
+  </div>
+
+  <div class="photo-card" data-title="Pertemuan Keluarga"
+       data-desc="Pertemuan hangat dua keluarga dalam silaturahmi awal."
+       data-img="public/foto2.jpg">
+    <img src="public/foto2.jpg" alt="Pertemuan keluarga">
+  </div>
+
+  <div class="photo-card" data-title="Prewedding"
+       data-desc="Sesi foto prewedding penuh kebahagiaan."
+       data-img="public/foto3.jpg">
+    <img src="public/foto3.jpg" alt="Prewedding">
+  </div>
+
+  <div class="photo-card" data-title="Momen Bersama"
+       data-desc="Kenangan sederhana yang jadi cerita indah."
+       data-img="public/foto4.jpg">
+    <img src="public/foto4.jpg" alt="Momen bersama">
+  </div>
+
+  <div class="photo-card" data-title="Persiapan Acara"
+       data-desc="Kesibukan penuh semangat menuju hari bahagia."
+       data-img="public/foto5.jpg">
+    <img src="public/foto5.jpg" alt="Persiapan">
+  </div>
+
+  <div class="photo-card" data-title="Hari Bahagia"
+       data-desc="Detik-detik berharga yang akan selalu dikenang."
+       data-img="public/foto6.jpg">
+    <img src="public/foto6.jpg" alt="Hari bahagia">
+  </div>
+
+</div>
+    <div class="photo-modal" id="photoModal">
+    <div class="photo-modal-content">
+
+    <button class="modal-close" id="modalClose">&times;</button>
+
+    <div class="photo-preview">
+      <img id="modalImg" src="" alt="">
+    </div>
+
+    <div class="photo-info">
+      <h2 id="modalTitle"></h2>
+      <p id="modalDesc"></p>
+    </div>
+
+  </div>
+</div>
+
+      <section class="section story reveal" id="story">
+        <p class="eyebrow">Love Story</p>
+        <h2>Perjalanan Kami</h2>
+        <div class="timeline">
+          <article>
+            <span>2019</span>
+            <h3>Pertemuan Pertama</h3>
+            <p>Kami bertemu dalam sebuah acara kecil yang kemudian menjadi awal cerita panjang.</p>
+          </article>
+          <article>
+            <span>2022</span>
+            <h3>Lamaran</h3>
+            <p>Dengan restu keluarga, kami memantapkan hati untuk melangkah bersama.</p>
+          </article>
+          <article>
+            <span>2026</span>
+            <h3>Hari Pernikahan</h3>
+            <p>Kami mengikat janji suci dan memulai babak baru kehidupan.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section gift reveal" id="gift">
+        <p class="eyebrow">Wedding Gift</p>
+        <h2>Amplop Digital</h2>
+        <div class="gift__wrap card">
+          <!-- GANTI QRIS: ubah src gambar QRIS di bawah dengan file QRIS sendiri -->
+          <img class="qris" src="qr.png" alt="QRIS hadiah pernikahan" />
+          <div>
+            <p>Doa restu merupakan hadiah terbaik. Jika berkenan memberi tanda kasih, dapat melalui:</p>
+            <!-- GANTI REKENING: ubah bank, nomor rekening, dan nama penerima di sini -->
+            <strong>BCA 1234567890</strong>
+            <span> Rizka muztika</span>
+          </div>
+        </div>
+      </section><section class="section rsvp reveal" id="rsvp">
+  <p class="eyebrow">RSVP</p>
+  <h2>Konfirmasi Kehadiran</h2>
+
+  <form class="card rsvp__form" 
+        id="rsvpForm"
+        name="rsvp"
+        method="POST"
+        data-netlify="true">
+
+    <input type="hidden" name="form-name" value="rsvp" />
+
+    <label>
+      Nama
+      <input type="text" name="name" placeholder="Nama lengkap" required />
+    </label>
+
+    <label>
+      Kehadiran
+      <select name="attendance" required>
+        <option value="">Pilih konfirmasi</option>
+        <option value="Hadir">Hadir</option>
+        <option value="Tidak Hadir">Tidak Hadir</option>
+      </select>
+    </label>
+
+    <label>
+      Ucapan
+      <textarea name="message" rows="4" placeholder="Tulis doa dan ucapan"></textarea>
+    </label>
+
+    <button class="gold-button" type="submit">Kirim RSVP</button>
+    <p class="form-message" id="formMessage" role="status"></p>
+
+  </form>
+</section>
+
+
+    <footer>
+      <p>Rian & Rizka muztika</p>
+      <span>Thank you for sharing our special day.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
